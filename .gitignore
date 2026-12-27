@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+# Assessment output describes how to attack an app: never commit it
+ledger.json
+discovery.json
+strix_runs/
